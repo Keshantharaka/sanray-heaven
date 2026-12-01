@@ -23,4 +23,4 @@ This package contains the complete responsive website, all client images, the Ne
    - In Netlify, go to **Forms -> Form notifications -> Add notification -> Email notification**.
    - Select form `inquiry` and enter `admin@sanrayheavencare.com.au`.
 5. **Connect Custom Domain:**
-   - Go to **Domain management** in Netlify to connect `sanrayheavencare.com.au` and enable free HTTPS/SSL.123
+   - Go to **Domain management** in Netlify to connect `sanrayheavencare.com.au` and enable free HTTPS/SSL.
